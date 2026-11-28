@@ -1,0 +1,17 @@
+{
+  "name": "subdomain-watch",
+  "main": "src/index.js",
+  "compatibility_date": "2026-11-01",
+
+  // 3x a day: 00:00, 08:00, 16:00 UTC (01:00, 09:00, 17:00 your time)
+  "triggers": { "crons": ["0 */8 * * *"] },
+
+  "kv_namespaces": [
+    { "binding": "SUBS", "id": "bee5dcaaf44c42319cbb8f6e4d8a0a31" }
+  ],
+
+  "vars": {
+    "DOMAINS": "x.com",
+    "NTFY_TOPIC": "sub-domain-iphone-notify"
+  }
+}

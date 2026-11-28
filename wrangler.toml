@@ -1,0 +1,10 @@
+[triggers]
+crons = ["0 */8 * * *"]
+
+[[kv_namespaces]]
+binding = "SUBS"
+id = "bee5dcaaf44c42319cbb8f6e4d8a0a31"
+
+[vars]
+DOMAINS = "x.com"
+NTFY_TOPIC = "sub-domain-iphone-notify"
